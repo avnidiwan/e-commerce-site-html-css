@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="cart.css">
+    
+</head>
+
+<body>
+    <div id="nav">
+        <span id="logo">
+            <h3>Let's Shop!</h3>
+        </span>
+        <span>
+            <span id="search"><input type="search" placeholder="Search by product name"><button type="submit"><i
+                        class="fa-solid fa-magnifying-glass"></i> </button></span>
+
+        </span>
+        <span id="options">
+            <select>
+                <option><a href="">ALL</a></option>
+                <option><a href="">Men</a></option>
+                <option><a href="">Women</a></option>
+                <option><a href="">Kids</a></option>
+                <option><a href="">Electronics</a></option>
+                <option><a href="">Home & Living</a></option>
+                <option><a href="">Beauty & personal care</a></option>
+                <option><a href="">Sports & Fitness</a></option>
+                <option><a href="">Books & Stationary</a></option>
+            </select>
+        </span>
+        <span id="deals" class="REMOVE">
+            <p class="small-font">Deals </p>
+            <p class="medium-font"> & Offers</p>
+        </span>
+        <span id="wishlist">
+            <div class="nav-text-format"><i class="fa-solid fa-heart"></i>
+                <p class="medium-font"></i>Wishlist</p>
+            </div>
+        </span>
+        <span id="lang" class="REMOVE">
+            <select>
+                <option>English</option>
+                <option>Hindi</option>
+                <option>Marathi</option>
+                <option>Tamil</option>
+                <option>Bengali</option>
+                <option>Malyalam</option>
+            </select>
+        </span>
+        <span id="profile">
+            <div class="nav-text-format"><i class="fa-solid fa-user"></i>
+                <p class="medium-font">Profile</p>
+            </div>
+        </span>
+        <span id="cart">
+            <div class="nav-text-format"><i class="fa-solid fa-cart-shopping"></i>
+                <!-- <p class="medium-font">Cart</p> -->
+                <a class="medium-font" href="/cart.html">Cart</a>
+            </div>
+        </span>
+    </div>
+
+
+    <div id="screen">
+        <div id="shop-cart">
+            <div id="product-details">
+                <div id="par1">
+                    Shopping Cart
+                </div>
+                <hr>
+                <div id="par2">
+                    <div id="img"><img src="https://images.pexels.com/photos/1656684/pexels-photo-1656684.jpeg"> </div>
+                    <div id="text">
+                        <p style="font-size:18px;">Comfy Cotton T-shirt</p>
+                        <p style="font-size:15px;">Ultra-soft cotton tee with relaxed fit.</p>
+                        <p style="font-size:12px; color:green">In Stock</p>
+                        <p style="font-size:14px; display:inline">
+                        <pre></pre>colours available: <div class="color-box" style="background-color: black;">
+                            <pre>  Black</pre>
+                        </div>
+                        <div class="color-box" style="background-color: whitesmoke;">
+                            <pre>  white</pre>
+                        </div>
+                        <div class="color-box" style="background-color: olive;">
+                            <pre>  Olive</pre>
+                        </div>
+                        </pre>
+                        </p>
+                        
+                        <p>
+                        <div id="quantity-box">
+                            <div id="quantity-box">
+                                <span ><button id="quantity-minus">-</button></span>
+                                <span id="quantity-value"> 1</span>
+                                <span><button id="quantity-plus">+</button></span>
+                            </div>
+                        </div>
+                        <pre id="opt"
+                            style="color:blue; font-size:12px;"> | Delete | Save for Later | See more like this | Share</pre>
+                        </p>
+                    </div>
+                    <div id="amount">
+                        <p>Price</p><br>
+                        <p>
+                        <div style="height:30px; width:70px; background-color: red; color:white; font-size:20px;"> 20%
+                            off</div>
+                        </p>
+                        <p style="color:red; font-size:15px;">Limited time deal</p>
+                        <p style="font-size:25px;"> &#8377; 699.00</p>
+                        <p style="font-size:15px;"><text>M.R.P.:</text><text style="text-decoration: line-through;">
+                                &#8377; 899.00</text></p>
+                    </div>
+
+                </div>
+                <hr>
+                <div id="par3"> Subtotal(1 item): &#8377; 699.00</div>
+            </div>
+            <div id="additional-details"></div>
+        </div>
+        <div id="details">
+            <div id="price">
+                <p> Add coupons</p>
+                <p>Subtotal (1 item): &#8377; 699 </p>
+                <p>
+                <div
+                    style="height:40px; width:80%; background-color: orange; color:black; border-radius:30px; display:flex; justify-content: center; align-items: center; ">
+                    Proceed to Buy</div>
+                </p>
+            </div>
+            <div id="delivery">
+                <p style="font-size:25px;">Deliver to</p>
+                <hr>
+                <p>Receiver's name</p>
+                <p> City</p>
+                <p>Pincode</p>
+                <p>Contact details</p>
+                <button>Change</button>
+                <button>Add new </button>
+                <p></p>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="cart.js"></script>
+</body>
+
+</html>
